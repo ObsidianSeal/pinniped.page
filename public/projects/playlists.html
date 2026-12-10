@@ -620,10 +620,20 @@
 				<i class="fa-regular fa-photo-film"></i>
 			</p>
 
-			<!-- <h2 class="note news">
-				<i class="fa-regular fa-bullhorn"></i> &ldquo;top albums&rdquo; data is now much more complete. Check it out!
+			<h2 class="note news">
+				<i class="fa-regular fa-bullhorn"></i> monthly playlists WILL END with February 2028, after 50 playlists
 				<div>ANNOUNCEMENT</div>
-			</h2> -->
+			</h2>
+
+			<h2 class="note news">
+				<i class="fa-regular fa-bullhorn"></i> the &lsquo;oops all...&rsquo; playlists are being discontinued and merged into the monthly playlists
+				<div>ANNOUNCEMENT</div>
+			</h2>
+
+			<h2 class="note news">
+				<i class="fa-regular fa-bullhorn"></i> &ldquo;CELESTIAL MOTIVATION&rdquo; may be leaving soon
+				<div>ANNOUNCEMENT</div>
+			</h2>
 
 			<h2 class="note"><i class="fa-regular fa-music-magnifying-glass"></i> Search all expanded playlists with your browser&rsquo;s built-in search function!</h2>
 
@@ -834,7 +844,7 @@
 							"-",
 						)}.png" class="cover" style="display: none" /></h2><div class="playlist-title-link-container"><a class="highlight-underline c1" href="https://music.youtube.com/playlist?list=${link}"  title="YouTube Music / &ldquo;${title}&rdquo; [GENERATED LINK; EXTERNAL]">listen <i class="fa-solid fa-arrow-up-right"></i></a><br /><a class="highlight-underline c1" href="${rateLink}"  title="rate &ldquo;${title}&rdquo; on &ldquo;10/10 would recommend&rdquo; [GENERATED LINK]">rate <i class="fa-solid fa-star fa-xs"></i></a></div></div><div class="playlist-info"><span title="added ${formatDate(added)} & updated ${formatDate(
 						lastUpdated,
-					)}">${added} → ${lastUpdated}</span> (group playlist) → ${totalTracks} TRACKS → ${totalTime}</div></div>`;
+					)}">group playlist → ${added} → ${lastUpdated}</span> → ${totalTracks} TRACKS → ${totalTime}</div></div>`;
 				// the rest of 'em
 				else
 					playlistContainer.innerHTML = `<i class="fa-solid fa-angle-right expand-button" tabindex="0" title="click to expand playlist"></i><div><div class="playlist-title"><h2>&ldquo;<span class="highlight-underline c5">${title}</span>&rdquo;<img src="../assets/png/playlists/${title

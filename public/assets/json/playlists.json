@@ -1410,35 +1410,6 @@
 				["ALL MY FELLAS", "Frizk", "ALL MY FELLAS", 2023]
 			]
 		},
-		"oops all bbno$": {
-			"link": "PLTKwBiSgGBsjjiHG659E5H4pwdu4ouhJ_",
-			"length": [21, "0:51:30"],
-			"added": "2025/07/25",
-			"updated": "2026/10/12",
-			"tracks": [
-				["C&rsquo;est La Vie", "Yung Gravy & bbno$ & Rich Brian", "Marvelous", 2022],
-				["swiper no swiping!", "Yung Gravy & bbno$ & BABY GRAVY", "Baby Gravy 3", 2023],
-				["You Need Jesus", "BABY GRAVY & Yung Gravy & bbno$", "You Need Jesus", 2023],
-				["edamame (feat. Rich Brian)", "bbno$", "edamame", 2021],
-				["i see london i see france", "bbno$", "i see london i see france", 2022],
-				["robert patekson", "bbno$", "bag or die", 2022],
-				["help herself", "bbno$ & diamond pistols", "help herself", 2021],
-				["antidepressants", "bbno$", "antidepressants", 2025],
-				["in my zone", "VALORANT & bbno$", "in my zone", 2025],
-				["mary poppins", "bbno$", "mary poppins", 2025],
-				["it boy", "bbno$", "bbno$", 2025],
-				["two", "bbno$", "bbno$", 2025],
-				["boom", "bbno$", "bbno$", 2025],
-				["1-800", "bbno$ & Ironmouse", "bbno$", 2025],
-				["hot topic", "bbno$", "bbno$", 2025],
-				["yezzir", "bbno$", "bbno$", 2025],
-				["gigolo", "bbno$", "bbno$", 2025],
-				["ADD", "bbno$", "bbno$", 2025],
-				["like this like that", "bbno$", "bbno$", 2025],
-				["bag TF up", "bbno$", "bbno$", 2025],
-				["main squeeze", "bbno$", "bbno$", 2025]
-			]
-		},
 		"oops all Conan Gray": {
 			"link": "PLTKwBiSgGBshXGSJkOXHcANOab62BsPRG",
 			"length": [35, "1:52:51"],
@@ -1840,7 +1811,7 @@
 		"🎵 - February 2024",
 		"🎵 - January 2024"
 	],
-	"other": ["oops all bbno$", "oops all Conan Gray", "oops all Exyl", "oops all Hozier", "oops all Jazz Emu", "oops all Noah Kahan", "⚡ Epic Music", "LETHAL COMPANY", "CELESTIAL MOTIVATION", "THE BIGGEST WALK"],
+	"other": ["oops all Conan Gray", "oops all Exyl", "oops all Hozier", "oops all Jazz Emu", "oops all Noah Kahan", "⚡ Epic Music", "LETHAL COMPANY", "CELESTIAL MOTIVATION", "THE BIGGEST WALK"],
 	"badges": [
 		["November 2026", "Ashe", "0.03%"],
 		["October 2026", "sombr", "0.5%"],
